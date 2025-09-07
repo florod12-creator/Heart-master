@@ -1,0 +1,2 @@
+Modelo,ROC-AUC,Exactitud,Precisión,Sensibilidad,F1
+RandomForest,0.93,0.84,0.80,0.86,0.83
